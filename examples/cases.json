@@ -1,0 +1,37 @@
+[
+  {
+    "name": "supported",
+    "reference": "Unopened items can be returned within 30 days. A receipt is required. Return shipping costs exactly $5.",
+    "answer": "Unopened items can be returned within 30 days. A receipt is required.",
+    "expected": ["supported", "supported"],
+    "overall": "supported"
+  },
+  {
+    "name": "not_supported",
+    "reference": "Unopened items can be returned within 30 days. A receipt is required. Return shipping costs exactly $5.",
+    "answer": "Refunds arrive within 24 hours. Every customer receives a free replacement.",
+    "expected": ["not_supported", "not_supported"],
+    "overall": "not_supported"
+  },
+  {
+    "name": "mixed",
+    "reference": "Unopened items can be returned within 30 days. A receipt is required. Return shipping costs exactly $5.",
+    "answer": "Unopened items can be returned within 30 days. Refunds arrive within 24 hours.",
+    "expected": ["supported", "not_supported"],
+    "overall": "mixed"
+  },
+  {
+    "name": "contradicted",
+    "reference": "A receipt is required. Return shipping costs exactly $5.",
+    "answer": "A receipt is not required. Return shipping costs exactly $10.",
+    "expected": ["contradicted", "contradicted"],
+    "overall": "contradicted"
+  },
+  {
+    "name": "off_topic",
+    "reference": "A receipt is required for returns.",
+    "answer": "Jupiter is the largest planet in the solar system.",
+    "expected": ["not_supported"],
+    "overall": "not_supported"
+  }
+]
